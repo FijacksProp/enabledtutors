@@ -20,43 +20,85 @@ export function TutorsClient() {
   return (
     <div className="bg-white py-12 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <Reveal className="max-w-3xl">
-          <p className="text-xs font-bold tracking-widest text-[#EA580C] uppercase">
-            Our Tutors
-          </p>
-          <h1 className="font-display mt-2 text-4xl leading-tight font-extrabold text-[#1D1128] sm:text-5xl">
-            Patient, vetted mentors across every subject
-          </h1>
-          <p className="mt-4 text-base leading-relaxed text-[#4A3B59] sm:text-lg">
-            Every EnabledTutors educator is interviewed for clarity, warmth, and curriculum expertise. Filter below or ask our team to recommend the best match.
-          </p>
-        </Reveal>
+        {/* Unique Hero: Warm Peach Community Banner with Avatar Stack */}
+        <Reveal>
+          <div className="glass-peach rounded-3xl p-6 sm:rounded-[2.25rem] sm:p-10">
+            <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+              <div className="max-w-2xl">
+                <p className="text-[11px] font-bold tracking-widest text-[#EA580C] uppercase sm:text-xs">
+                  Our Tutors
+                </p>
+                <h1 className="font-display mt-2 text-3xl leading-[1.12] font-extrabold text-[#1D1128] sm:text-5xl">
+                  Patient, vetted mentors across every subject
+                </h1>
+                <p className="mt-3 text-sm leading-relaxed text-[#4A3B59] sm:mt-4 sm:text-lg">
+                  Every EnabledTutors educator is interviewed for clarity, warmth, and curriculum expertise. Filter below or ask our team to recommend the best match.
+                </p>
+              </div>
 
-        <div
-          role="tablist"
-          aria-label="Filter tutors by curriculum"
-          className="mt-8 flex flex-wrap gap-2.5"
-        >
-          {CURRICULUM_FILTERS.map((item) => {
-            const active = filter === item;
-            return (
-              <button
-                key={item}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                onClick={() => setFilter(item)}
-                className={`cursor-pointer rounded-full px-5 py-2.5 text-sm font-bold transition-colors ${
-                  active
-                    ? "bg-[#6D1D7C] text-white"
-                    : "glass-card text-[#4A3B59] hover:bg-[#F6F1FC] hover:text-[#6D1D7C]"
-                }`}
-              >
-                {item}
-              </button>
-            );
-          })}
-        </div>
+              <div className="flex shrink-0 items-center gap-4 rounded-2xl bg-white p-4 shadow-xs lg:flex-col lg:items-start lg:gap-2.5 lg:p-5">
+                <div className="flex -space-x-3">
+                  <div className="relative h-11 w-11 overflow-hidden rounded-full border-2 border-white">
+                    <Image
+                      src="/images/tutor-female.jpg"
+                      alt="EnabledTutors mentor"
+                      fill
+                      sizes="44px"
+                      unoptimized
+                      className="scale-[1.28] object-cover"
+                    />
+                  </div>
+                  <div className="relative h-11 w-11 overflow-hidden rounded-full border-2 border-white">
+                    <Image
+                      src="/images/tutor-male.jpg"
+                      alt="EnabledTutors mentor"
+                      fill
+                      sizes="44px"
+                      unoptimized
+                      className="scale-[1.28] object-cover"
+                    />
+                  </div>
+                  <div className="flex h-11 w-11 items-center justify-center rounded-full border-2 border-white bg-[#6D1D7C] text-xs font-extrabold text-white">
+                    30+
+                  </div>
+                </div>
+                <div>
+                  <p className="text-xs font-bold text-[#1D1128]">Vetted educators</p>
+                  <p className="text-[11px] font-medium text-[#5B4B6B]">
+                    Nigerian, British &amp; Coding
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Single-line Filter Bar on all screen sizes */}
+            <div
+              role="tablist"
+              aria-label="Filter tutors by curriculum"
+              className="mt-6 inline-flex w-full max-w-md items-center gap-1 rounded-full bg-white p-1 shadow-xs sm:mt-7 sm:w-auto sm:max-w-none sm:gap-1.5 sm:p-1.5"
+            >
+              {CURRICULUM_FILTERS.map((item) => {
+                const active = filter === item;
+                return (
+                  <button
+                    key={item}
+                    type="button"
+                    role="tab"
+                    aria-selected={active}
+                    onClick={() => setFilter(item)}
+                    className={`flex-1 cursor-pointer whitespace-nowrap rounded-full px-2 py-2 text-center text-xs font-bold transition-colors sm:flex-none sm:px-5 sm:py-2.5 sm:text-sm ${
+                      active
+                        ? "bg-[#6D1D7C] text-white"
+                        : "text-[#4A3B59] hover:bg-[#F6F1FC] hover:text-[#6D1D7C]"
+                    }`}
+                  >
+                    {item}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        </Reveal>
 
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {tutors.map((tutor) => (

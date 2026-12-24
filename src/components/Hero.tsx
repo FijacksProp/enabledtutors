@@ -54,10 +54,10 @@ export function Hero() {
             Friendly, vetted tutors from <strong className="font-semibold text-[#1D1128]">Enabled Multiconcept</strong> who learn how your child thinks, then teach to it. One student, one tutor, every lesson—from Primary through WAEC, IGCSE &amp; Coding.
           </p>
 
-          <div className="mt-8 flex flex-wrap items-center gap-3.5">
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
             <Link
               href="/book"
-              className="btn-purple inline-flex items-center gap-2.5 rounded-full px-7 py-3.5 text-base font-bold text-white"
+              className="btn-purple inline-flex w-full items-center justify-center gap-2.5 whitespace-nowrap rounded-full px-7 py-3.5 text-base font-bold text-white sm:w-auto"
             >
               Book your first lesson
               <ArrowRight className="h-4 w-4" />
@@ -65,7 +65,7 @@ export function Hero() {
 
             <Link
               href="/tutors"
-              className="glass-card inline-flex items-center gap-2 rounded-full px-6 py-3.5 text-base font-bold text-[#6D1D7C] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#F6F1FC]"
+              className="glass-card inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-full px-6 py-3.5 text-base font-bold text-[#6D1D7C] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#F6F1FC] sm:w-auto"
             >
               Meet our tutors
             </Link>

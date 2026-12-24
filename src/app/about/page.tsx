@@ -33,20 +33,52 @@ export default function AboutPage() {
   return (
     <div className="bg-white py-12 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <Reveal className="max-w-3xl">
-          <p className="text-xs font-bold tracking-widest text-[#EA580C] uppercase">
-            About EnabledTutors
-          </p>
-          <h1 className="font-display mt-2 text-4xl leading-tight font-extrabold text-[#1D1128] sm:text-5xl">
-            Personalized 1-to-1 education built to unlock confidence.
-          </h1>
-          <p className="mt-5 text-base leading-relaxed text-[#4A3B59] sm:text-lg">
-            EnabledTutors is the dedicated private tutoring network of{" "}
-            <strong className="font-semibold text-[#1D1128]">
-              {SITE_CONTACT.parentCompany}
-            </strong>
-            . We connect primary and high school students with experienced mentors for subject mastery, exam preparation, homework support, and practical coding skills.
-          </p>
+        {/* Unique Hero: Editorial Split Mission Band */}
+        <Reveal>
+          <div className="glass-lavender grid gap-8 rounded-3xl p-6 sm:rounded-[2.25rem] sm:p-10 lg:grid-cols-12 lg:items-center lg:gap-10">
+            <div className="lg:col-span-7">
+              <p className="text-[11px] font-bold tracking-widest text-[#EA580C] uppercase sm:text-xs">
+                About EnabledTutors
+              </p>
+              <h1 className="font-display mt-2 text-3xl leading-[1.12] font-extrabold text-[#1D1128] sm:text-5xl">
+                Personalized 1-to-1 education built to unlock confidence.
+              </h1>
+              <p className="mt-4 text-sm leading-relaxed text-[#4A3B59] sm:mt-5 sm:text-lg">
+                EnabledTutors is the dedicated private tutoring network of{" "}
+                <strong className="font-semibold text-[#1D1128]">
+                  {SITE_CONTACT.parentCompany}
+                </strong>
+                . We connect primary and high school students with experienced mentors for subject mastery, exam preparation, homework support, and practical coding skills.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-3 gap-3 lg:col-span-5 lg:grid-cols-1 lg:gap-3.5">
+              <div className="rounded-2xl bg-white p-3.5 shadow-xs sm:p-5">
+                <p className="font-display text-2xl font-extrabold text-[#6D1D7C] sm:text-3xl">
+                  200+
+                </p>
+                <p className="mt-0.5 text-[11px] leading-snug font-medium text-[#4A3B59] sm:text-xs">
+                  Students matched across tracks
+                </p>
+              </div>
+              <div className="rounded-2xl bg-white p-3.5 shadow-xs sm:p-5">
+                <p className="font-display text-2xl font-extrabold text-[#EA580C] sm:text-3xl">
+                  1-to-1
+                </p>
+                <p className="mt-0.5 text-[11px] leading-snug font-medium text-[#4A3B59] sm:text-xs">
+                  Dedicated tutor every session
+                </p>
+              </div>
+              <div className="rounded-2xl bg-white p-3.5 shadow-xs sm:p-5">
+                <p className="font-display text-2xl font-extrabold text-[#1D1128] sm:text-3xl">
+                  4.9/5
+                </p>
+                <p className="mt-0.5 text-[11px] leading-snug font-medium text-[#4A3B59] sm:text-xs">
+                  Parent rating for patience &amp; clarity
+                </p>
+              </div>
+            </div>
+          </div>
         </Reveal>
 
         <Reveal delay={0.06} className="mt-12">

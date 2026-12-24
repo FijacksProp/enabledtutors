@@ -45,29 +45,32 @@ export function BecomeATutorClient() {
     <div className="bg-white py-12 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
+          {/* Unique Hero: Accent-Rule Editorial Header with Perk Cards */}
           <div className="lg:col-span-5">
             <Reveal>
-              <p className="text-xs font-bold tracking-widest text-[#EA580C] uppercase">
-                Careers &amp; Mentorship
-              </p>
-              <h1 className="font-display mt-2 text-4xl leading-tight font-extrabold text-[#1D1128] sm:text-5xl">
-                Teach with EnabledTutors
-              </h1>
-              <p className="mt-4 text-base leading-relaxed text-[#4A3B59]">
-                We welcome patient, subject-confident educators who love helping primary and high school learners thrive 1-to-1.
-              </p>
+              <div className="border-l-4 border-[#EA580C] pl-5">
+                <p className="text-[11px] font-bold tracking-widest text-[#EA580C] uppercase sm:text-xs">
+                  Careers &amp; Mentorship
+                </p>
+                <h1 className="font-display mt-2 text-3xl leading-[1.12] font-extrabold text-[#1D1128] sm:text-5xl">
+                  Teach with EnabledTutors
+                </h1>
+                <p className="mt-3 text-sm leading-relaxed text-[#4A3B59] sm:mt-4 sm:text-base">
+                  We welcome patient, subject-confident educators who love helping primary and high school learners thrive 1-to-1.
+                </p>
+              </div>
 
-              <ul className="mt-7 space-y-3">
+              <div className="mt-7 space-y-3">
                 {PERKS.map((perk) => (
-                  <li
+                  <div
                     key={perk}
-                    className="flex items-start gap-2.5 text-sm font-medium text-[#2E1D3F]"
+                    className="glass-sky flex items-start gap-3 rounded-2xl p-4 text-sm font-medium text-[#2E1D3F]"
                   >
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#6D1D7C]" />
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#2563EB]" />
                     <span>{perk}</span>
-                  </li>
+                  </div>
                 ))}
-              </ul>
+              </div>
             </Reveal>
           </div>
 

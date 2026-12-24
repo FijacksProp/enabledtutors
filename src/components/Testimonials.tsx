@@ -80,7 +80,7 @@ export function Testimonials() {
                     {item.headline}
                   </span>
                   <span
-                    className={`shrink-0 text-xs font-bold ${
+                    className={`shrink-0 whitespace-nowrap text-xs font-bold ${
                       isSelected ? "text-[#6D1D7C]" : "text-[#786889]"
                     }`}
                   >

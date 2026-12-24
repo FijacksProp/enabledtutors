@@ -40,44 +40,47 @@ export function SubjectsClient() {
   return (
     <div className="bg-white py-12 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <Reveal className="max-w-3xl">
-          <p className="text-xs font-bold tracking-widest text-[#EA580C] uppercase">
-            Subjects &amp; Exam Mastery
-          </p>
-          <h1 className="font-display mt-2 text-4xl leading-tight font-extrabold text-[#1D1128] sm:text-5xl">
-            Structured 1-to-1 programs across every stage
-          </h1>
-          <p className="mt-4 text-base leading-relaxed text-[#4A3B59] sm:text-lg">
-            Filter by curriculum to explore our core subjects, Exam Mastery tracks, and Coding pathways.
-          </p>
-        </Reveal>
+        {/* Unique Hero: Deep Purple Centered Spotlight with Integrated Single-Line Filter */}
+        <Reveal>
+          <div className="glass-purple rounded-3xl px-5 py-9 text-center sm:rounded-[2.25rem] sm:px-10 sm:py-12">
+            <p className="text-[11px] font-bold tracking-widest text-[#F59E0B] uppercase sm:text-xs">
+              Subjects &amp; Exam Mastery
+            </p>
+            <h1 className="font-display mx-auto mt-2 max-w-3xl text-3xl leading-[1.12] font-extrabold text-white sm:text-5xl">
+              Structured 1-to-1 programs across every stage
+            </h1>
+            <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-purple-100/90 sm:mt-4 sm:text-lg">
+              Filter by curriculum to explore our core subjects, Exam Mastery tracks, and Coding pathways.
+            </p>
 
-        {/* Filter Bar */}
-        <div
-          role="tablist"
-          aria-label="Filter subjects by curriculum"
-          className="mt-8 flex flex-wrap gap-2.5"
-        >
-          {FILTERS.map((item) => {
-            const active = filter === item;
-            return (
-              <button
-                key={item}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                onClick={() => setFilter(item)}
-                className={`cursor-pointer rounded-full px-5 py-2.5 text-sm font-bold transition-colors ${
-                  active
-                    ? "bg-[#6D1D7C] text-white"
-                    : "glass-card text-[#4A3B59] hover:bg-[#F6F1FC] hover:text-[#6D1D7C]"
-                }`}
-              >
-                {item}
-              </button>
-            );
-          })}
-        </div>
+            {/* Single-line Filter Bar on all screen sizes */}
+            <div
+              role="tablist"
+              aria-label="Filter subjects by curriculum"
+              className="mx-auto mt-7 inline-flex w-full max-w-md items-center gap-1 rounded-full border border-white/20 bg-white/10 p-1 sm:w-auto sm:max-w-none sm:gap-1.5 sm:p-1.5"
+            >
+              {FILTERS.map((item) => {
+                const active = filter === item;
+                return (
+                  <button
+                    key={item}
+                    type="button"
+                    role="tab"
+                    aria-selected={active}
+                    onClick={() => setFilter(item)}
+                    className={`flex-1 cursor-pointer whitespace-nowrap rounded-full px-2 py-2 text-center text-xs font-bold transition-colors sm:flex-none sm:px-5 sm:py-2.5 sm:text-sm ${
+                      active
+                        ? "bg-white text-[#6D1D7C] shadow-xs"
+                        : "text-white/90 hover:bg-white/15 hover:text-white"
+                    }`}
+                  >
+                    {item}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        </Reveal>
 
         {/* Subject Cards */}
         <div className="mt-8 grid gap-6 md:grid-cols-2">

@@ -239,45 +239,75 @@ export function BookClient() {
     <div className="bg-white py-12 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
+          {/* Unique Hero: Dark Plum Concierge Card */}
           <div className="lg:col-span-5">
             <Reveal>
-              <p className="text-xs font-bold tracking-widest text-[#EA580C] uppercase">
-                First Diagnostic Lesson
-              </p>
-              <h1 className="font-display mt-2 text-4xl leading-tight font-extrabold text-[#1D1128] sm:text-5xl">
-                Book your child&apos;s first 1-to-1 lesson
-              </h1>
-              <p className="mt-4 text-base leading-relaxed text-[#4A3B59]">
-                Share a few details and our coordinator will pair your child with a vetted tutor for a 60-minute diagnostic lesson tailored to their goals.
-              </p>
+              <div className="glass-dark rounded-3xl p-6 text-white sm:rounded-[2rem] sm:p-8">
+                <p className="text-[11px] font-bold tracking-widest text-[#F59E0B] uppercase sm:text-xs">
+                  First Diagnostic Lesson
+                </p>
+                <h1 className="font-display mt-2 text-3xl leading-[1.12] font-extrabold text-white sm:text-4xl">
+                  Book your child&apos;s first 1-to-1 lesson
+                </h1>
+                <p className="mt-3 text-sm leading-relaxed text-purple-100/85 sm:text-base">
+                  Share a few details and our coordinator will pair your child with a vetted tutor for a 60-minute diagnostic lesson tailored to their goals.
+                </p>
 
-              <div className="glass-lavender mt-8 space-y-4 rounded-3xl p-6">
-                <h2 className="font-display text-lg font-bold text-[#1D1128]">
-                  Prefer to talk directly?
-                </h2>
-                <a
-                  href={getWhatsAppUrl("Hello EnabledTutors! I'd like to book a first lesson.")}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-3 text-sm font-semibold text-[#1D1128] hover:text-[#6D1D7C]"
-                >
-                  <WhatsAppIcon className="h-4 w-4" />
-                  <span>{SITE_CONTACT.phonePrimary} (WhatsApp)</span>
-                </a>
-                <a
-                  href={`tel:${SITE_CONTACT.phoneSecondary.replace(/\s+/g, "")}`}
-                  className="flex items-center gap-3 text-sm font-semibold text-[#1D1128] hover:text-[#6D1D7C]"
-                >
-                  <Phone className="h-4 w-4 text-[#6D1D7C]" />
-                  <span>{SITE_CONTACT.phoneSecondary}</span>
-                </a>
-                <a
-                  href={`mailto:${SITE_CONTACT.email}`}
-                  className="flex items-center gap-3 text-sm font-semibold text-[#1D1128] hover:text-[#6D1D7C]"
-                >
-                  <Mail className="h-4 w-4 text-[#EA580C]" />
-                  <span>{SITE_CONTACT.email}</span>
-                </a>
+                <div className="mt-6 space-y-3 border-t border-white/10 pt-5 text-xs sm:text-sm">
+                  <div className="flex items-start gap-3">
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-[#EA580C] text-[11px] font-extrabold text-white">
+                      01
+                    </span>
+                    <span className="text-purple-100/90">
+                      Submit your child&apos;s class, curriculum, and preferred days
+                    </span>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-white/15 text-[11px] font-extrabold text-white">
+                      02
+                    </span>
+                    <span className="text-purple-100/90">
+                      Our coordinator matches the right tutor same-day
+                    </span>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-white/15 text-[11px] font-extrabold text-white">
+                      03
+                    </span>
+                    <span className="text-purple-100/90">
+                      Attend your 60-minute live diagnostic session online
+                    </span>
+                  </div>
+                </div>
+
+                <div className="glass-dark-tile mt-6 space-y-3.5 rounded-2xl p-5">
+                  <h2 className="font-display text-base font-bold text-white">
+                    Prefer to talk directly?
+                  </h2>
+                  <a
+                    href={getWhatsAppUrl("Hello EnabledTutors! I'd like to book a first lesson.")}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-3 text-sm font-semibold text-purple-50 hover:text-[#F59E0B]"
+                  >
+                    <WhatsAppIcon className="h-4 w-4" />
+                    <span>{SITE_CONTACT.phonePrimary} (WhatsApp)</span>
+                  </a>
+                  <a
+                    href={`tel:${SITE_CONTACT.phoneSecondary.replace(/\s+/g, "")}`}
+                    className="flex items-center gap-3 text-sm font-semibold text-purple-50 hover:text-[#F59E0B]"
+                  >
+                    <Phone className="h-4 w-4 text-purple-200" />
+                    <span>{SITE_CONTACT.phoneSecondary}</span>
+                  </a>
+                  <a
+                    href={`mailto:${SITE_CONTACT.email}`}
+                    className="flex items-center gap-3 text-sm font-semibold text-purple-50 hover:text-[#F59E0B]"
+                  >
+                    <Mail className="h-4 w-4 text-[#F59E0B]" />
+                    <span className="break-all">{SITE_CONTACT.email}</span>
+                  </a>
+                </div>
               </div>
             </Reveal>
           </div>
