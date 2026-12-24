@@ -31,108 +31,107 @@ const STANDARDS = [
 
 export default function AboutPage() {
   return (
-    <div className="bg-white py-12 sm:py-16 lg:py-20">
+    <div className="bg-white py-10 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        {/* Unique Hero: Editorial Split Mission Band */}
+        {/* Clean Open Editorial Hero */}
         <Reveal>
-          <div className="glass-lavender grid gap-8 rounded-3xl p-6 sm:rounded-[2.25rem] sm:p-10 lg:grid-cols-12 lg:items-center lg:gap-10">
+          <div className="max-w-3xl">
+            <p className="text-xs font-bold tracking-widest text-[#EA580C] uppercase">
+              About EnabledTutors
+            </p>
+            <h1 className="font-display mt-3 text-3xl leading-[1.12] font-extrabold text-[#1D1128] sm:text-5xl">
+              Personalized 1-to-1 education built to unlock confidence.
+            </h1>
+            <p className="mt-4 text-base leading-relaxed text-[#4A3B59] sm:mt-5 sm:text-lg">
+              EnabledTutors is the private tutoring network of{" "}
+              <strong className="font-semibold text-[#1D1128]">
+                {SITE_CONTACT.parentCompany}
+              </strong>
+              . We pair primary and high school students with vetted mentors for core subjects, exam preparation, homework support, and coding.
+            </p>
+          </div>
+
+          {/* Airy Hairline Stats Row (no cramped boxes) */}
+          <dl className="mt-8 grid grid-cols-1 gap-6 border-y border-[#E9E2F2] py-6 sm:mt-10 sm:grid-cols-3 sm:gap-8 sm:py-7">
+            <div>
+              <dt className="font-display text-3xl font-extrabold text-[#6D1D7C] sm:text-4xl">
+                200+
+              </dt>
+              <dd className="mt-1 text-sm text-[#4A3B59]">
+                Students matched across Nigerian, British &amp; Coding tracks
+              </dd>
+            </div>
+            <div>
+              <dt className="font-display text-3xl font-extrabold text-[#EA580C] sm:text-4xl">
+                1-to-1
+              </dt>
+              <dd className="mt-1 text-sm text-[#4A3B59]">
+                Dedicated tutor built around your child&apos;s pace every session
+              </dd>
+            </div>
+            <div>
+              <dt className="font-display text-3xl font-extrabold text-[#1D1128] sm:text-4xl">
+                4.9/5
+              </dt>
+              <dd className="mt-1 text-sm text-[#4A3B59]">
+                Parent rating for patience, clarity, and steady progress
+              </dd>
+            </div>
+          </dl>
+        </Reveal>
+
+        {/* Open Two-Column Approach Section (no nested congested cards) */}
+        <Reveal delay={0.05} className="mt-12 sm:mt-16">
+          <div className="grid gap-8 lg:grid-cols-12 lg:items-start lg:gap-12">
             <div className="lg:col-span-7">
-              <p className="text-[11px] font-bold tracking-widest text-[#EA580C] uppercase sm:text-xs">
-                About EnabledTutors
+              <p className="text-xs font-bold tracking-widest text-[#6D1D7C] uppercase">
+                Our Approach · LearnENABLED
               </p>
-              <h1 className="font-display mt-2 text-3xl leading-[1.12] font-extrabold text-[#1D1128] sm:text-5xl">
-                Personalized 1-to-1 education built to unlock confidence.
-              </h1>
-              <p className="mt-4 text-sm leading-relaxed text-[#4A3B59] sm:mt-5 sm:text-lg">
-                EnabledTutors is the dedicated private tutoring network of{" "}
-                <strong className="font-semibold text-[#1D1128]">
-                  {SITE_CONTACT.parentCompany}
-                </strong>
-                . We connect primary and high school students with experienced mentors for subject mastery, exam preparation, homework support, and practical coding skills.
+              <h2 className="font-display mt-2 text-2xl font-extrabold text-[#1D1128] sm:text-3xl">
+                Why we insist on one tutor, one student
+              </h2>
+              <p className="mt-4 text-base leading-relaxed text-[#4A3B59]">
+                In a classroom of thirty, bright students often stay quiet when a topic moves too fast—and soon start believing they are &ldquo;just bad at Maths&rdquo; or falling behind. With one dedicated mentor, we slow down on shaky foundations, celebrate small wins, and turn hesitation into genuine mastery.
               </p>
             </div>
 
-            <div className="grid grid-cols-3 gap-3 lg:col-span-5 lg:grid-cols-1 lg:gap-3.5">
-              <div className="rounded-2xl bg-white p-3.5 shadow-xs sm:p-5">
-                <p className="font-display text-2xl font-extrabold text-[#6D1D7C] sm:text-3xl">
-                  200+
-                </p>
-                <p className="mt-0.5 text-[11px] leading-snug font-medium text-[#4A3B59] sm:text-xs">
-                  Students matched across tracks
-                </p>
-              </div>
-              <div className="rounded-2xl bg-white p-3.5 shadow-xs sm:p-5">
-                <p className="font-display text-2xl font-extrabold text-[#EA580C] sm:text-3xl">
-                  1-to-1
-                </p>
-                <p className="mt-0.5 text-[11px] leading-snug font-medium text-[#4A3B59] sm:text-xs">
-                  Dedicated tutor every session
-                </p>
-              </div>
-              <div className="rounded-2xl bg-white p-3.5 shadow-xs sm:p-5">
-                <p className="font-display text-2xl font-extrabold text-[#1D1128] sm:text-3xl">
-                  4.9/5
-                </p>
-                <p className="mt-0.5 text-[11px] leading-snug font-medium text-[#4A3B59] sm:text-xs">
-                  Parent rating for patience &amp; clarity
-                </p>
-              </div>
+            <div className="border-t border-[#E9E2F2] pt-6 lg:col-span-5 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8">
+              <p className="text-xs font-bold tracking-wider text-[#EA580C] uppercase">
+                Part of Enabled Multiconcept
+              </p>
+              <p className="mt-2.5 text-sm leading-relaxed text-[#4A3B59] sm:text-base">
+                Alongside EnabledTutors and LearnENABLED, Enabled Multiconcept runs leadership, writing, and empowerment initiatives helping young learners grow beyond exams.
+              </p>
+              <a
+                href={SITE_CONTACT.parentUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-[#6D1D7C] hover:text-[#EA580C]"
+              >
+                Visit Enabled Multiconcept on Instagram
+                <ExternalLink className="h-3.5 w-3.5" />
+              </a>
             </div>
           </div>
         </Reveal>
 
-        <Reveal delay={0.06} className="mt-12">
-          <div className="glass-lavender rounded-[2rem] p-7 sm:p-10">
-            <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
-              <div className="lg:col-span-7">
-                <p className="text-xs font-bold tracking-widest text-[#6D1D7C] uppercase">
-                  Our Approach · LearnENABLED
-                </p>
-                <h2 className="font-display mt-2 text-2xl font-extrabold text-[#1D1128] sm:text-3xl">
-                  Why we insist on one tutor, one student
-                </h2>
-                <p className="mt-4 text-base leading-relaxed text-[#4A3B59]">
-                  In a classroom of thirty, bright students often stay quiet when a topic moves too fast—and soon start believing they are &ldquo;just bad at Maths&rdquo; or &ldquo;not a science person.&rdquo; With one dedicated mentor, we slow down on shaky foundations, celebrate small wins, and turn hesitation into genuine mastery.
-                </p>
-              </div>
-              <div className="rounded-2xl bg-white p-6 shadow-xs lg:col-span-5">
-                <p className="text-xs font-bold tracking-wider text-[#EA580C] uppercase">
-                  Part of Enabled Multiconcept
-                </p>
-                <p className="mt-2 text-sm leading-relaxed text-[#4A3B59]">
-                  Alongside EnabledTutors and LearnENABLED, Enabled Multiconcept runs leadership, writing, and empowerment initiatives helping young learners grow beyond exams.
-                </p>
-                <a
-                  href={SITE_CONTACT.parentUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-[#6D1D7C] hover:text-[#EA580C]"
-                >
-                  Visit Enabled Multiconcept on Instagram
-                  <ExternalLink className="h-3.5 w-3.5" />
-                </a>
-              </div>
-            </div>
-          </div>
-        </Reveal>
-
-        <div className="mt-14">
+        <div className="mt-14 sm:mt-16">
           <Reveal>
             <h2 className="font-display text-2xl font-extrabold text-[#1D1128] sm:text-3xl">
               How we select and train our tutors
             </h2>
           </Reveal>
-          <div className="mt-6 grid gap-5 sm:grid-cols-2">
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 sm:gap-5">
             {STANDARDS.map((item, idx) => (
               <Reveal key={item.title} delay={idx * 0.05}>
-                <div className="glass-card h-full rounded-3xl p-6 sm:p-7">
+                <div className="glass-card h-full rounded-2xl p-5 sm:rounded-3xl sm:p-7">
                   <div className="flex items-start gap-3">
                     <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#6D1D7C]" />
                     <div>
-                      <h3 className="font-display text-xl font-bold text-[#1D1128]">
+                      <h3 className="font-display text-lg font-bold text-[#1D1128] sm:text-xl">
                         {item.title}
                       </h3>
-                      <p className="mt-2 text-sm leading-relaxed text-[#4A3B59] sm:text-base">
+                      <p className="mt-1.5 text-sm leading-relaxed text-[#4A3B59] sm:mt-2 sm:text-base">
                         {item.body}
                       </p>
                     </div>
@@ -143,8 +142,8 @@ export default function AboutPage() {
           </div>
         </div>
 
-        <Reveal delay={0.08} className="mt-14">
-          <div className="glass-dark flex flex-col justify-between gap-6 rounded-[2rem] p-8 sm:flex-row sm:items-center sm:p-10">
+        <Reveal delay={0.08} className="mt-12 sm:mt-14">
+          <div className="glass-dark flex flex-col justify-between gap-6 rounded-3xl p-6 sm:flex-row sm:items-center sm:rounded-[2rem] sm:p-10">
             <div>
               <h2 className="font-display text-2xl font-extrabold text-white sm:text-3xl">
                 Ready to meet the right tutor for your child?
@@ -153,17 +152,17 @@ export default function AboutPage() {
                 Start with a 1-to-1 diagnostic session tailored to your child&apos;s goals.
               </p>
             </div>
-            <div className="flex flex-wrap gap-3">
+            <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:gap-3">
               <Link
                 href="/book"
-                className="btn-orange inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-bold text-white"
+                className="btn-orange inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-full px-6 py-3 text-sm font-bold text-white sm:w-auto"
               >
                 Book first lesson
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
                 href="/tutors"
-                className="glass-dark-tile inline-flex items-center rounded-full px-5 py-3 text-sm font-bold text-white hover:bg-white/15"
+                className="glass-dark-tile inline-flex w-full items-center justify-center whitespace-nowrap rounded-full px-5 py-3 text-sm font-bold text-white hover:bg-white/15 sm:w-auto"
               >
                 Browse tutors
               </Link>

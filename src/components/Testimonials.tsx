@@ -29,7 +29,7 @@ export function Testimonials() {
         <div className="mt-10 grid gap-6 lg:grid-cols-12 lg:gap-8">
           {/* Featured Quote Card */}
           <div className="lg:col-span-6">
-            <div className="glass-lavender flex h-full min-h-[300px] flex-col justify-between rounded-[2rem] p-7 sm:p-9">
+            <div className="glass-lavender flex h-full min-h-[220px] flex-col justify-between rounded-3xl p-5 sm:min-h-[300px] sm:rounded-[2rem] sm:p-9">
               <div>
                 <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-[#EA580C] text-white">
                   <Quote className="h-5 w-5" />
@@ -70,13 +70,13 @@ export function Testimonials() {
                   type="button"
                   aria-pressed={isSelected}
                   onClick={() => setSelectedId(item.id)}
-                  className={`flex cursor-pointer items-center justify-between gap-4 rounded-2xl px-5 py-4 text-left transition-all duration-200 ${
+                  className={`flex cursor-pointer items-center justify-between gap-3 rounded-2xl px-4 py-3.5 text-left transition-all duration-200 sm:gap-4 sm:px-5 sm:py-4 ${
                     isSelected
                       ? "glass-card border-[#6D1D7C] bg-white ring-1 ring-[#6D1D7C]/30"
                       : "glass-card opacity-75 hover:opacity-100"
                   }`}
                 >
-                  <span className="font-display text-base font-bold text-[#1D1128] sm:text-lg">
+                  <span className="font-display text-sm font-bold text-[#1D1128] sm:text-lg">
                     {item.headline}
                   </span>
                   <span

@@ -10,7 +10,7 @@ export function TutorsGrid() {
   return (
     <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <Reveal>
-        <div className="glass-peach rounded-[2.25rem] p-6 sm:p-10 lg:p-12">
+        <div className="glass-peach rounded-3xl p-5 sm:rounded-[2.25rem] sm:p-10 lg:p-12">
           <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <div className="max-w-2xl">
               <p className="text-xs font-bold tracking-widest text-[#EA580C] uppercase">

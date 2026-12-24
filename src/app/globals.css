@@ -13,6 +13,7 @@
     background-color: #ffffff;
     color: #1D1128;
     font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+    overflow-x: clip;
   }
 
   body {

@@ -47,7 +47,7 @@ export function ValueProps() {
             return (
               <Reveal key={item.id} delay={index * 0.05}>
                 <div
-                  className={`${TINT_CLASS[item.tint]} group h-full rounded-3xl p-6 transition-all duration-300 hover:-translate-y-1 sm:p-8`}
+                  className={`${TINT_CLASS[item.tint]} group h-full rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1 sm:rounded-3xl sm:p-8`}
                 >
                   <div
                     className={`inline-flex h-12 w-12 items-center justify-center rounded-2xl border transition-transform duration-300 group-hover:scale-105 ${ICON_BG[item.tint]}`}

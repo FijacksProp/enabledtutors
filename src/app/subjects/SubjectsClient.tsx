@@ -43,12 +43,11 @@ export function SubjectsClient() {
         {/* Unique Hero: Airy Split Academic Catalog Header */}
         <Reveal>
           <div className="grid gap-8 border-b border-[#E9E2F2] pb-10 lg:grid-cols-12 lg:items-end lg:gap-10 lg:pb-12">
-            <div className="lg:col-span-7">
-              <div className="inline-flex items-center gap-2 rounded-full bg-[#F6F1FC] px-3.5 py-1.5 text-[11px] font-bold tracking-wider text-[#6D1D7C] uppercase sm:text-xs">
-                <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C]" />
-                Subjects &amp; Exam Mastery
-              </div>
-              <h1 className="font-display mt-3 text-3xl leading-[1.1] font-extrabold text-[#1D1128] sm:text-5xl">
+            <div className="min-w-0 lg:col-span-7">
+              <p className="text-xs font-bold tracking-widest text-[#EA580C] uppercase">
+                Curriculum &amp; Exams
+              </p>
+              <h1 className="font-display mt-2 text-3xl leading-[1.1] font-extrabold text-[#1D1128] sm:text-5xl">
                 Structured 1-to-1 programs across every stage
               </h1>
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#4A3B59] sm:mt-4 sm:text-lg">

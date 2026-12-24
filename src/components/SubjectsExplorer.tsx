@@ -15,9 +15,9 @@ export function SubjectsExplorer() {
   return (
     <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <Reveal>
-        <div className="glass-purple rounded-3xl p-5 sm:rounded-[2.25rem] sm:p-10 lg:p-12">
+        <div className="glass-purple overflow-hidden rounded-3xl p-5 sm:rounded-[2.25rem] sm:p-10 lg:p-12">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-            <div className="max-w-2xl">
+            <div className="min-w-0 max-w-2xl">
               <p className="text-[11px] font-bold tracking-widest text-[#F59E0B] uppercase sm:text-xs">
                 Nigerian · British · Coding
               </p>
@@ -38,39 +38,41 @@ export function SubjectsExplorer() {
             </Link>
           </div>
 
-          <div className="mt-6 grid gap-4 sm:mt-8 lg:grid-cols-12 lg:gap-8">
-            {/* Mobile Horizontal Pill Tabs (single line scroll) */}
-            <div
-              role="tablist"
-              aria-label="Subjects and learning tracks"
-              className="no-scrollbar -mx-1 flex flex-nowrap items-center gap-2 overflow-x-auto px-1 pb-1 lg:hidden"
-            >
-              {SUBJECT_TRACKS.map((track) => {
-                const isActive = track.id === activeTrack.id;
-                return (
-                  <button
-                    key={track.id}
-                    type="button"
-                    role="tab"
-                    aria-selected={isActive}
-                    onClick={() => setSelectedId(track.id)}
-                    className={`shrink-0 cursor-pointer whitespace-nowrap rounded-full px-4 py-2 text-xs font-bold transition-all duration-200 ${
-                      isActive
-                        ? "bg-white text-[#6D1D7C] shadow-xs"
-                        : "border border-white/20 bg-white/10 text-white/90 hover:bg-white/20"
-                    }`}
-                  >
-                    {track.name}
-                  </button>
-                );
-              })}
+          <div className="mt-6 grid min-w-0 gap-4 sm:mt-8 lg:grid-cols-12 lg:gap-8">
+            {/* Mobile Horizontal Pill Tabs (contained inside card width) */}
+            <div className="min-w-0 w-full overflow-hidden lg:hidden">
+              <div
+                role="tablist"
+                aria-label="Subjects and learning tracks"
+                className="no-scrollbar flex w-full flex-nowrap items-center gap-2 overflow-x-auto pb-1"
+              >
+                {SUBJECT_TRACKS.map((track) => {
+                  const isActive = track.id === activeTrack.id;
+                  return (
+                    <button
+                      key={track.id}
+                      type="button"
+                      role="tab"
+                      aria-selected={isActive}
+                      onClick={() => setSelectedId(track.id)}
+                      className={`shrink-0 cursor-pointer whitespace-nowrap rounded-full px-3.5 py-2 text-xs font-bold transition-all duration-200 ${
+                        isActive
+                          ? "bg-white text-[#6D1D7C] shadow-xs"
+                          : "border border-white/20 bg-white/10 text-white/90 hover:bg-white/20"
+                      }`}
+                    >
+                      {track.name}
+                    </button>
+                  );
+                })}
+              </div>
             </div>
 
             {/* Desktop Vertical Tabs */}
             <div
               role="tablist"
               aria-label="Subjects and learning tracks"
-              className="hidden flex-col gap-2.5 lg:col-span-5 lg:flex"
+              className="hidden min-w-0 flex-col gap-2.5 lg:col-span-5 lg:flex"
             >
               {SUBJECT_TRACKS.map((track) => {
                 const isActive = track.id === activeTrack.id;
@@ -88,7 +90,7 @@ export function SubjectsExplorer() {
                     }`}
                   >
                     <div className="flex items-center justify-between gap-3">
-                      <div>
+                      <div className="min-w-0">
                         <p className="font-display text-lg font-bold sm:text-xl">
                           {track.name}
                         </p>
@@ -108,7 +110,7 @@ export function SubjectsExplorer() {
             </div>
 
             {/* Right Detail Card */}
-            <div className="lg:col-span-7">
+            <div className="min-w-0 lg:col-span-7">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={activeTrack.id}
@@ -117,14 +119,14 @@ export function SubjectsExplorer() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -8 }}
                   transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-                  className="flex h-full flex-col justify-between rounded-2xl bg-white p-5 shadow-lg sm:rounded-3xl sm:p-8"
+                  className="flex h-full min-w-0 flex-col justify-between rounded-2xl bg-white p-5 shadow-lg sm:rounded-3xl sm:p-8"
                 >
                   <div>
-                    <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
                       <p className="text-[11px] font-bold tracking-wider text-[#EA580C] uppercase sm:text-xs">
                         {activeTrack.curricula.join(" · ")}
                       </p>
-                      <span className="text-[11px] font-semibold whitespace-nowrap text-[#6D1D7C] sm:text-xs">
+                      <span className="text-[11px] font-semibold text-[#6D1D7C] sm:text-xs">
                         {activeTrack.subtitle}
                       </span>
                     </div>
@@ -133,19 +135,19 @@ export function SubjectsExplorer() {
                       {activeTrack.name}
                     </h3>
 
-                    <p className="mt-1.5 text-xs font-semibold text-[#6D1D7C] sm:mt-2 sm:text-sm">
+                    <p className="mt-1.5 text-xs leading-relaxed font-semibold text-[#6D1D7C] sm:mt-2 sm:text-sm">
                       {activeTrack.levelsSummary}
                     </p>
 
-                    <p className="mt-3.5 text-sm leading-relaxed text-[#4A3B59] sm:mt-4 sm:text-base">
+                    <p className="mt-3 text-sm leading-relaxed text-[#4A3B59] sm:mt-4 sm:text-base">
                       {activeTrack.description}
                     </p>
 
-                    <ul className="mt-4 grid gap-2 sm:mt-5 sm:grid-cols-2 sm:gap-2.5">
+                    <ul className="mt-4 grid gap-2.5 sm:mt-5 sm:grid-cols-2">
                       {activeTrack.topics.map((topic) => (
                         <li
                           key={topic}
-                          className="flex items-start gap-2 text-sm font-medium text-[#2E1D3F]"
+                          className="flex items-start gap-2 text-sm leading-snug font-medium text-[#2E1D3F]"
                         >
                           <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#6D1D7C]" />
                           <span>{topic}</span>
@@ -155,7 +157,7 @@ export function SubjectsExplorer() {
                   </div>
 
                   <div className="mt-6 flex flex-col gap-3.5 border-t border-[#E9E2F2] pt-4 sm:mt-7 sm:flex-row sm:items-center sm:justify-between sm:gap-4 sm:pt-5">
-                    <div>
+                    <div className="min-w-0">
                       <p className="text-[11px] font-semibold text-[#5B4B6B] uppercase sm:text-xs">
                         Lesson Format
                       </p>
@@ -169,10 +171,10 @@ export function SubjectsExplorer() {
 
                     <Link
                       href={`/book?subject=${encodeURIComponent(activeTrack.name)}`}
-                      className="btn-purple inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-full px-6 py-3 text-sm font-bold text-white sm:w-auto"
+                      className="btn-purple inline-flex w-full items-center justify-center gap-2 whitespace-nowrap rounded-full px-5 py-3 text-sm font-bold text-white sm:w-auto sm:px-6"
                     >
                       Ask about {activeTrack.name}
-                      <ArrowRight className="h-4 w-4" />
+                      <ArrowRight className="h-4 w-4 shrink-0" />
                     </Link>
                   </div>
                 </motion.div>

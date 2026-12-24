@@ -22,9 +22,9 @@ export function TutorsClient() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Unique Hero: Warm Peach Community Banner with Avatar Stack */}
         <Reveal>
-          <div className="glass-peach rounded-3xl p-6 sm:rounded-[2.25rem] sm:p-10">
-            <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
-              <div className="max-w-2xl">
+          <div className="glass-peach overflow-hidden rounded-3xl p-5 sm:rounded-[2.25rem] sm:p-10">
+            <div className="flex min-w-0 flex-col gap-5 lg:flex-row lg:items-center lg:justify-between lg:gap-6">
+              <div className="min-w-0 max-w-2xl">
                 <p className="text-[11px] font-bold tracking-widest text-[#EA580C] uppercase sm:text-xs">
                   Our Tutors
                 </p>

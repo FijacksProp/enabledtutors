@@ -87,7 +87,7 @@ function BookFormContent() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="glass-card space-y-5 rounded-3xl p-6 sm:p-8">
+    <form onSubmit={handleSubmit} className="glass-card space-y-5 rounded-3xl p-5 sm:p-8">
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
           <label htmlFor="book-parent-name" className="mb-1.5 block text-xs font-bold text-[#2E1D3F]">

@@ -85,7 +85,7 @@ export function HowItWorks() {
 
           {/* Dynamic Preview Stage */}
           <div className="lg:col-span-6">
-            <div className="glass-lavender min-h-[360px] rounded-[2rem] p-6 sm:p-8">
+            <div className="glass-lavender min-h-[300px] rounded-3xl p-5 sm:min-h-[360px] sm:rounded-[2rem] sm:p-8">
               <AnimatePresence mode="wait">
                 {activeStep === 0 && (
                   <motion.div
@@ -247,7 +247,7 @@ export function HowItWorks() {
                       <p className="text-sm font-bold text-[#1D1128]">
                         Same tutor, steady weekly momentum
                       </p>
-                      <div className="mt-4 grid grid-cols-8 gap-1.5">
+                      <div className="mt-4 grid grid-cols-4 gap-1.5 sm:grid-cols-8">
                         {["W1", "W2", "W3", "W4", "W5", "W6", "W7", "W8"].map(
                           (week, i) => (
                             <div
