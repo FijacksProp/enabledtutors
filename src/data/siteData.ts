@@ -15,10 +15,6 @@ export interface SubjectTrack {
   levelsSummary: string;
   description: string;
   topics: string[];
-  featuredTutor: {
-    name: string;
-    role: string;
-  };
 }
 
 export interface HowItWorksStep {
@@ -57,7 +53,7 @@ export interface FaqItem {
 export const SITE_CONTACT = {
   brandName: "EnabledTutors",
   parentCompany: "Enabled Multiconcept",
-  parentUrl: "https://enabledmulticoncept.com/",
+  parentUrl: "https://www.instagram.com/enabledmulticoncept/",
   phonePrimary: "+234 708 858 2690",
   phoneSecondary: "+234 806 518 7048",
   email: "info@enabledmulticoncept.com",
@@ -81,10 +77,10 @@ export const HERO_OUTCOMES: OutcomeStory[] = [
   },
   {
     id: "outcome-2",
-    subject: "Sciences (JSS3 to SSS2)",
+    subject: "English & Literacy",
     before: "Exam anxiety",
     after: "Top of class",
-    student: "Chisom, boosted Chemistry & Physics scores",
+    student: "Chisom, boosted reading & essay scores",
     track: "Exam Mastery",
   },
   {
@@ -99,7 +95,7 @@ export const HERO_OUTCOMES: OutcomeStory[] = [
 
 export const STATS_ITEMS = [
   {
-    value: "500+",
+    value: "200+",
     label: "students matched across Nigerian, British & Coding tracks",
   },
   {
@@ -158,17 +154,13 @@ export const SUBJECT_TRACKS: SubjectTrack[] = [
       "WAEC, JAMB, IGCSE & GCSE past-paper mastery",
       "Weekly homework & school test coaching",
     ],
-    featuredTutor: {
-      name: "Daniel Adeyemi",
-      role: "Lead Maths & Further Maths Tutor",
-    },
   },
   {
     id: "english",
     name: "English & Literacy",
     subtitle: "Primary to High School",
     curricula: ["Nigerian", "British"],
-    levelsSummary: "KS1–KS3 · Common Entrance · 11+ · WAEC / NECO · IGCSE & GCSE English",
+    levelsSummary: "Primary · Common Entrance · 11+ · WAEC / NECO · IGCSE & GCSE English",
     description:
       "Clear reading comprehension, structured essay writing, grammar mastery, and articulate speaking—tailored to both Nigerian and British mark schemes.",
     topics: [
@@ -177,29 +169,6 @@ export const SUBJECT_TRACKS: SubjectTrack[] = [
       "Summary writing & lexis/structure for WAEC",
       "IGCSE & GCSE literature text analysis",
     ],
-    featuredTutor: {
-      name: "Amara Okafor",
-      role: "English & 11+ Specialist",
-    },
-  },
-  {
-    id: "sciences",
-    name: "Sciences",
-    subtitle: "Biology, Chemistry & Physics",
-    curricula: ["Nigerian", "British"],
-    levelsSummary: "Primary Science · JSS Basic Science · SSS / WAEC / JAMB · IGCSE / GCSE · A-Level",
-    description:
-      "Real-world examples, visual diagrams, and step-by-step lab reasoning that turn Physics, Chemistry, and Biology from memorization into real understanding.",
-    topics: [
-      "Physics mechanics, electricity & calculations",
-      "Organic, inorganic & stoichiometry in Chemistry",
-      "Biology systems, genetics & structured answers",
-      "Alternative-to-practical & exam technique",
-    ],
-    featuredTutor: {
-      name: "Zainab Balogun",
-      role: "Biology & Chemistry Mentor",
-    },
   },
   {
     id: "exam-mastery",
@@ -215,10 +184,6 @@ export const SUBJECT_TRACKS: SubjectTrack[] = [
       "Timed past-paper sprints with mark-scheme feedback",
       "High-yield revision plans before exam season",
     ],
-    featuredTutor: {
-      name: "Tunde Babatunde",
-      role: "Exam Mastery Coach",
-    },
   },
   {
     id: "coding",
@@ -234,10 +199,6 @@ export const SUBJECT_TRACKS: SubjectTrack[] = [
       "Modern web design with HTML, CSS & JavaScript",
       "Algorithms & GCSE Computer Science prep",
     ],
-    featuredTutor: {
-      name: "Samuel Eze",
-      role: "Coding & Computer Science Tutor",
-    },
   },
   {
     id: "homework",
@@ -253,10 +214,6 @@ export const SUBJECT_TRACKS: SubjectTrack[] = [
       "Study organization & note-taking habits",
       "Bi-weekly parent progress updates",
     ],
-    featuredTutor: {
-      name: "Ngozi Chukwu",
-      role: "Primary & Junior School Mentor",
-    },
   },
 ];
 
@@ -275,7 +232,7 @@ export const HOW_IT_WORKS_STEPS: HowItWorksStep[] = [
   },
   {
     number: "03",
-    title: "Try your first lesson free",
+    title: "Try your first lesson",
     description:
       "Experience a full 1-to-1 diagnostic session first—no pressure and no commitment until you love the fit.",
   },
@@ -402,9 +359,9 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     id: "faq-1",
     category: "Getting Started",
-    question: "Is the first lesson really free?",
+    question: "How does the first lesson work?",
     answer:
-      "Yes. Your child receives a full 1-to-1 diagnostic trial lesson with their matched tutor at zero cost and with no payment details required upfront. You only decide on a plan afterward if you love the fit.",
+      "Your child begins with a full 1-to-1 diagnostic session with their matched tutor so we can assess current gaps, learning style, and goals before recommending a recurring weekly plan.",
   },
   {
     id: "faq-2",
@@ -418,14 +375,14 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: "Curricula & Exams",
     question: "Which curricula do EnabledTutors cover?",
     answer:
-      "We teach across the Nigerian curriculum (Primary, BECE, WAEC, NECO, JAMB), the British curriculum (KS1–KS3, 11+, Common Entrance, IGCSE/GCSE, A-Level), and practical Coding tracks (Scratch, Python, Web Development, and GCSE Computer Science).",
+      "We teach across the Nigerian curriculum (Primary, BECE, WAEC, NECO, JAMB), the British curriculum (Primary, 11+, Common Entrance, IGCSE/GCSE, A-Level), and practical Coding tracks (Scratch, Python, Web Development, and GCSE Computer Science).",
   },
   {
     id: "faq-4",
     category: "Curricula & Exams",
     question: "Can my child combine academic subjects with Coding or Homework support?",
     answer:
-      "Yes. Many families schedule Maths or Sciences twice a week alongside a weekend Coding session or regular guided homework mentorship under our LearnENABLED plans.",
+      "Yes. Many families schedule Maths or English twice a week alongside a weekday or weekend Coding session or regular guided homework mentorship under our LearnENABLED plans.",
   },
   {
     id: "faq-5",

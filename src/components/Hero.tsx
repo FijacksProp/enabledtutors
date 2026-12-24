@@ -59,7 +59,7 @@ export function Hero() {
               href="/book"
               className="btn-purple inline-flex items-center gap-2.5 rounded-full px-7 py-3.5 text-base font-bold text-white"
             >
-              Book a free first lesson
+              Book your first lesson
               <ArrowRight className="h-4 w-4" />
             </Link>
 

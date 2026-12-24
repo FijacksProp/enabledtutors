@@ -106,7 +106,7 @@ export function TutorsClient() {
                   href={`/book?tutor=${encodeURIComponent(tutor.name)}&subject=${encodeURIComponent(tutor.subjects)}`}
                   className="inline-flex items-center gap-1.5 text-sm font-bold text-[#6D1D7C] hover:text-[#EA580C]"
                 >
-                  Book free trial with {tutor.name.split(" ")[0]}
+                  Book a lesson with {tutor.name.split(" ")[0]}
                   <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>

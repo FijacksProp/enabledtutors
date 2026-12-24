@@ -4,7 +4,7 @@ import { FaqClient } from "./FaqClient";
 export const metadata: Metadata = {
   title: "FAQ",
   description:
-    "Answers to common questions about EnabledTutors free trial lessons, curricula, scheduling, and plans.",
+    "Answers to common questions about EnabledTutors first lessons, curricula, scheduling, and plans.",
 };
 
 export default function FaqPage() {

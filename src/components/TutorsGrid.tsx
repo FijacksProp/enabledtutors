@@ -76,7 +76,7 @@ export function TutorsGrid() {
                       href={`/book?tutor=${encodeURIComponent(tutor.name)}&subject=${encodeURIComponent(tutor.subjects)}`}
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#6D1D7C] transition-colors hover:text-[#EA580C]"
                     >
-                      Request a trial with {tutor.name.split(" ")[0]}
+                      Request a lesson with {tutor.name.split(" ")[0]}
                       <ArrowRight className="h-3.5 w-3.5" />
                     </Link>
                   </div>

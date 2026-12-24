@@ -27,11 +27,11 @@ export function FinalCta() {
           <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
             <div className="lg:col-span-7">
               <h2 className="font-display text-3xl leading-tight font-extrabold text-white sm:text-4xl lg:text-5xl">
-                Their first lesson is{" "}
-                <span className="text-[#F59E0B]">on us.</span>
+                Start with a diagnostic{" "}
+                <span className="text-[#F59E0B]">first lesson.</span>
               </h2>
               <p className="mt-4 max-w-xl text-base leading-relaxed text-purple-100/85 sm:text-lg">
-                Meet a vetted tutor, see how your child connects with them, and decide after. Nothing to sign and nothing to pay for the first session.
+                Meet a vetted tutor, see how your child connects with them, and get a clear learning plan tailored to their pace and goals.
               </p>
 
               <ul className="mt-6 flex flex-col gap-3">
@@ -53,13 +53,13 @@ export function FinalCta() {
                   href="/book"
                   className="btn-orange inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-base font-bold text-white"
                 >
-                  Book a free first lesson
+                  Book your first lesson
                   <ArrowRight className="h-4 w-4" />
                 </Link>
 
                 <a
                   href={getWhatsAppUrl(
-                    "Hello EnabledTutors! I would like to book a free first lesson for my child."
+                    "Hello EnabledTutors! I would like to book a first lesson for my child."
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -74,7 +74,7 @@ export function FinalCta() {
             <div className="lg:col-span-5">
               <div className="glass-dark-tile rounded-3xl p-6">
                 <p className="text-xs font-bold tracking-wider text-[#F59E0B] uppercase">
-                  Inside the 60-minute trial
+                  Inside the 60-minute first lesson
                 </p>
                 <div className="mt-4 flex flex-col gap-4">
                   {FIRST_LESSON_STEPS.map((step) => (

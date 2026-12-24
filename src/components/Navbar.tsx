@@ -76,7 +76,7 @@ export function Navbar() {
             href="/book"
             className="btn-purple inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-white"
           >
-            Free first lesson
+            Book first lesson
             <ArrowRight className="h-3.5 w-3.5" />
           </Link>
         </div>
@@ -132,7 +132,7 @@ export function Navbar() {
                   onClick={() => setMobileOpen(false)}
                   className="btn-purple inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-bold text-white"
                 >
-                  Book a free first lesson
+                  Book your first lesson
                   <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>

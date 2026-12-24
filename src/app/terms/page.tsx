@@ -20,7 +20,7 @@ export default function TermsPage() {
             EnabledTutors provides personalized 1-to-1 online tutoring services under {SITE_CONTACT.parentCompany}.
           </p>
           <p>
-            Every new family is eligible for one complimentary 60-minute diagnostic trial lesson before selecting a recurring plan. Ongoing lesson schedules may be rescheduled with at least 12 hours&apos; notice.
+            Every new family begins with a 60-minute 1-to-1 diagnostic first lesson before selecting a recurring plan. Ongoing lesson schedules may be rescheduled with at least 12 hours&apos; notice.
           </p>
           <p>
             For questions about plans, safeguarding, or scheduling, email{" "}

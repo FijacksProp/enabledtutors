@@ -25,7 +25,7 @@ export function SubjectsExplorer() {
                 Where does your child need a little help?
               </h2>
               <p className="mt-3 text-base leading-relaxed text-purple-100/90 sm:text-lg">
-                Choose a subject to explore what we cover. Not sure where the gap is? Book a free diagnostic session and we&apos;ll assess it together.
+                Choose a subject to explore what we cover. Not sure where the gap is? Book a diagnostic session and we&apos;ll assess it together.
               </p>
             </div>
 
@@ -130,12 +130,12 @@ export function SubjectsExplorer() {
                   <div className="mt-7 flex flex-col gap-4 border-t border-[#E9E2F2] pt-5 sm:flex-row sm:items-center sm:justify-between">
                     <div>
                       <p className="text-xs font-semibold text-[#5B4B6B] uppercase">
-                        Lead Mentor
+                        Lesson Format
                       </p>
                       <p className="text-sm font-bold text-[#1D1128]">
-                        {activeTrack.featuredTutor.name} ·{" "}
+                        1-to-1 live online ·{" "}
                         <span className="font-medium text-[#4A3B59]">
-                          {activeTrack.featuredTutor.role}
+                          Weekday &amp; weekend scheduling
                         </span>
                       </p>
                     </div>

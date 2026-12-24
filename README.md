@@ -1,6 +1,6 @@
 # EnabledTutors
 
-Personalized 1-to-1 online tutoring website for **EnabledTutors** (an educational arm of [Enabled Multiconcept](https://enabledmulticoncept.com/)), covering Nigerian, British, and Coding curricula.
+Personalized 1-to-1 online tutoring website for **EnabledTutors** (an educational arm of [Enabled Multiconcept](https://www.instagram.com/enabledmulticoncept/)), covering Nigerian, British, and Coding curricula.
 
 ## Tech Stack
 

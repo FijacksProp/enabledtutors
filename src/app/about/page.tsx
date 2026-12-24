@@ -21,7 +21,7 @@ const STANDARDS = [
   },
   {
     title: "Cross-curriculum fluency",
-    body: "Our mentors work across Nigerian (NERDC, WAEC, JAMB), British (KS1–KS3, 11+, IGCSE, A-Level), and practical Coding tracks.",
+    body: "Our mentors work across Nigerian (NERDC, WAEC, JAMB), British (Primary, 11+, IGCSE, A-Level), and practical Coding tracks.",
   },
   {
     title: "Clear communication with parents",
@@ -76,7 +76,7 @@ export default function AboutPage() {
                   rel="noopener noreferrer"
                   className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-[#6D1D7C] hover:text-[#EA580C]"
                 >
-                  Visit enabledmulticoncept.com
+                  Visit Enabled Multiconcept on Instagram
                   <ExternalLink className="h-3.5 w-3.5" />
                 </a>
               </div>
@@ -118,7 +118,7 @@ export default function AboutPage() {
                 Ready to meet the right tutor for your child?
               </h2>
               <p className="mt-2 text-sm text-purple-100/85 sm:text-base">
-                Start with a free 1-to-1 diagnostic session—zero obligation.
+                Start with a 1-to-1 diagnostic session tailored to your child&apos;s goals.
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
@@ -126,7 +126,7 @@ export default function AboutPage() {
                 href="/book"
                 className="btn-orange inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-bold text-white"
               >
-                Book free first lesson
+                Book first lesson
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link

@@ -113,7 +113,7 @@ export function HowItWorks() {
                         Hello! My son is in JSS3 (British/Nigerian blend) and needs help with Algebra and Python coding.
                       </div>
                       <div className="max-w-[85%] rounded-2xl rounded-bl-sm bg-[#6D1D7C] px-4 py-3 text-sm text-white">
-                        Welcome! We&apos;d love to help. Would weekday evenings around 5pm work for a free 1-to-1 diagnostic session?
+                        Welcome! We&apos;d love to help. Would weekday evenings around 5pm work for a 1-to-1 diagnostic session?
                       </div>
                     </div>
 
@@ -185,10 +185,10 @@ export function HowItWorks() {
                   >
                     <div className="flex items-center justify-between">
                       <span className="text-xs font-bold tracking-wider text-[#EA580C] uppercase">
-                        Free First Lesson
+                        First Diagnostic Lesson
                       </span>
                       <span className="text-xs font-semibold text-[#5B4B6B]">
-                        No card required
+                        60 mins · 1-to-1 online
                       </span>
                     </div>
 
@@ -202,7 +202,7 @@ export function HowItWorks() {
                         </div>
                         <div>
                           <p className="font-display text-lg font-bold text-[#1D1128]">
-                            JSS3 / Year 9 Maths Trial
+                            JSS3 / Year 9 Maths Session
                           </p>
                           <p className="text-xs font-medium text-[#5B4B6B]">
                             5:00 PM · 60 mins online · with Daniel

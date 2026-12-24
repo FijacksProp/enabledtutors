@@ -66,7 +66,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/book" className="transition-colors hover:text-white">
-                  Book Free Trial
+                  Book First Lesson
                 </Link>
               </li>
             </ul>

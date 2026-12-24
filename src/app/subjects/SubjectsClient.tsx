@@ -17,7 +17,7 @@ const EXAM_PATHWAYS = [
   },
   {
     region: "British Curriculum",
-    exams: "KS1–KS3 · 11+ Entrance · Cambridge IGCSE · GCSE · A-Level",
+    exams: "Primary · 11+ Entrance · Cambridge IGCSE · GCSE · A-Level",
     summary:
       "Structured mark-scheme coaching, analytical writing, and extended problem solving for UK and international British schools.",
   },
@@ -121,13 +121,13 @@ export function SubjectsClient() {
 
               <div className="mt-6 flex items-center justify-between border-t border-[#E9E2F2] pt-4">
                 <p className="text-xs font-semibold text-[#5B4B6B]">
-                  Lead: <span className="text-[#1D1128]">{track.featuredTutor.name}</span>
+                  1-to-1 live online lessons
                 </p>
                 <Link
                   href={`/book?subject=${encodeURIComponent(track.name)}`}
                   className="inline-flex items-center gap-1.5 text-sm font-bold text-[#6D1D7C] hover:text-[#EA580C]"
                 >
-                  Book free trial
+                  Book first lesson
                   <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>

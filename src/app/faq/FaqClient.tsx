@@ -35,7 +35,7 @@ export function FaqClient() {
             Answers for parents &amp; students
           </h1>
           <p className="mt-4 text-base leading-relaxed text-[#4A3B59] sm:text-lg">
-            Everything you need to know about our free diagnostic trial, curricula, online setup, and flexible plans.
+            Everything you need to know about our first diagnostic lesson, curricula, online setup, and flexible plans.
           </p>
         </Reveal>
 
@@ -107,7 +107,7 @@ export function FaqClient() {
                 Still have a question?
               </h2>
               <p className="mt-1 text-sm text-[#4A3B59]">
-                Chat directly with our coordinator or book a free trial session.
+                Chat directly with our coordinator or book a first lesson.
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
@@ -124,7 +124,7 @@ export function FaqClient() {
                 href="/book"
                 className="btn-purple inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-bold text-white"
               >
-                Book free lesson
+                Book first lesson
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </div>

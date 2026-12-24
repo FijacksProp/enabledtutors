@@ -28,7 +28,7 @@ function BookFormContent() {
   };
 
   const summaryLines = [
-    `Hello EnabledTutors! I'd like to book a free first lesson.`,
+    `Hello EnabledTutors! I'd like to book a first lesson.`,
     `Parent/Guardian: ${parentName || "Not provided"}`,
     phone ? `Phone/WhatsApp: ${phone}` : "",
     email ? `Email: ${email}` : "",
@@ -41,7 +41,7 @@ function BookFormContent() {
 
   const handoffText = summaryLines.join("\n");
   const mailtoUrl = `mailto:${SITE_CONTACT.email}?subject=${encodeURIComponent(
-    `Free First Lesson Request - ${subject}`
+    `First Lesson Request - ${subject}`
   )}&body=${encodeURIComponent(handoffText)}`;
 
   if (submitted) {
@@ -51,7 +51,7 @@ function BookFormContent() {
           <CheckCircle2 className="h-8 w-8" />
         </div>
         <h2 className="font-display mt-4 text-3xl font-extrabold text-[#1D1128]">
-          Your free lesson request is ready!
+          Your first lesson request is ready!
         </h2>
         <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-[#4A3B59] sm:text-base">
           Choose WhatsApp for same-day matching, or send the pre-filled email directly to our coordinator.
@@ -145,7 +145,7 @@ function BookFormContent() {
             className="w-full rounded-xl border border-[#DFD5EB] bg-white px-4 py-3 text-sm text-[#1D1128] outline-none focus:border-[#6D1D7C] focus:ring-2 focus:ring-purple-100"
           >
             <option>Nigerian (NERDC / WAEC / JAMB)</option>
-            <option>British (KS1–KS3 / IGCSE / A-Level)</option>
+            <option>British (Primary / IGCSE / A-Level)</option>
             <option>Nigerian + British</option>
             <option>Coding &amp; Tech Skills</option>
           </select>
@@ -179,7 +179,7 @@ function BookFormContent() {
             type="text"
             value={subject}
             onChange={(e) => setSubject(e.target.value)}
-            placeholder="e.g. Mathematics, Sciences, Python"
+            placeholder="e.g. Mathematics, English, Python"
             className="w-full rounded-xl border border-[#DFD5EB] bg-white px-4 py-3 text-sm text-[#1D1128] outline-none focus:border-[#6D1D7C] focus:ring-2 focus:ring-purple-100"
           />
         </div>
@@ -218,7 +218,7 @@ function BookFormContent() {
           type="submit"
           className="btn-purple cursor-pointer rounded-full px-7 py-3.5 text-sm font-bold text-white"
         >
-          Request Free First Lesson
+          Request First Lesson
         </button>
         <a
           href={getWhatsAppUrl(handoffText)}
@@ -242,13 +242,13 @@ export function BookClient() {
           <div className="lg:col-span-5">
             <Reveal>
               <p className="text-xs font-bold tracking-widest text-[#EA580C] uppercase">
-                Free First Lesson
+                First Diagnostic Lesson
               </p>
               <h1 className="font-display mt-2 text-4xl leading-tight font-extrabold text-[#1D1128] sm:text-5xl">
-                Book your child&apos;s free 1-to-1 trial
+                Book your child&apos;s first 1-to-1 lesson
               </h1>
               <p className="mt-4 text-base leading-relaxed text-[#4A3B59]">
-                Share a few details and our coordinator will pair your child with a vetted tutor for a full 60-minute diagnostic lesson—completely free.
+                Share a few details and our coordinator will pair your child with a vetted tutor for a 60-minute diagnostic lesson tailored to their goals.
               </p>
 
               <div className="glass-lavender mt-8 space-y-4 rounded-3xl p-6">
@@ -256,7 +256,7 @@ export function BookClient() {
                   Prefer to talk directly?
                 </h2>
                 <a
-                  href={getWhatsAppUrl("Hello EnabledTutors! I'd like to book a free first lesson.")}
+                  href={getWhatsAppUrl("Hello EnabledTutors! I'd like to book a first lesson.")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 text-sm font-semibold text-[#1D1128] hover:text-[#6D1D7C]"
