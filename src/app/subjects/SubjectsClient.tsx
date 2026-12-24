@@ -40,44 +40,101 @@ export function SubjectsClient() {
   return (
     <div className="bg-white py-12 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        {/* Unique Hero: Deep Purple Centered Spotlight with Integrated Single-Line Filter */}
+        {/* Unique Hero: Airy Split Academic Catalog Header */}
         <Reveal>
-          <div className="glass-purple rounded-3xl px-5 py-9 text-center sm:rounded-[2.25rem] sm:px-10 sm:py-12">
-            <p className="text-[11px] font-bold tracking-widest text-[#F59E0B] uppercase sm:text-xs">
-              Subjects &amp; Exam Mastery
-            </p>
-            <h1 className="font-display mx-auto mt-2 max-w-3xl text-3xl leading-[1.12] font-extrabold text-white sm:text-5xl">
-              Structured 1-to-1 programs across every stage
-            </h1>
-            <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-purple-100/90 sm:mt-4 sm:text-lg">
-              Filter by curriculum to explore our core subjects, Exam Mastery tracks, and Coding pathways.
-            </p>
+          <div className="grid gap-8 border-b border-[#E9E2F2] pb-10 lg:grid-cols-12 lg:items-end lg:gap-10 lg:pb-12">
+            <div className="lg:col-span-7">
+              <div className="inline-flex items-center gap-2 rounded-full bg-[#F6F1FC] px-3.5 py-1.5 text-[11px] font-bold tracking-wider text-[#6D1D7C] uppercase sm:text-xs">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#EA580C]" />
+                Subjects &amp; Exam Mastery
+              </div>
+              <h1 className="font-display mt-3 text-3xl leading-[1.1] font-extrabold text-[#1D1128] sm:text-5xl">
+                Structured 1-to-1 programs across every stage
+              </h1>
+              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#4A3B59] sm:mt-4 sm:text-lg">
+                From foundational numeracy and literacy to WAEC, IGCSE, and hands-on coding—filter by curriculum below to explore each track.
+              </p>
 
-            {/* Single-line Filter Bar on all screen sizes */}
-            <div
-              role="tablist"
-              aria-label="Filter subjects by curriculum"
-              className="mx-auto mt-7 inline-flex w-full max-w-md items-center gap-1 rounded-full border border-white/20 bg-white/10 p-1 sm:w-auto sm:max-w-none sm:gap-1.5 sm:p-1.5"
-            >
-              {FILTERS.map((item) => {
-                const active = filter === item;
-                return (
-                  <button
-                    key={item}
-                    type="button"
-                    role="tab"
-                    aria-selected={active}
-                    onClick={() => setFilter(item)}
-                    className={`flex-1 cursor-pointer whitespace-nowrap rounded-full px-2 py-2 text-center text-xs font-bold transition-colors sm:flex-none sm:px-5 sm:py-2.5 sm:text-sm ${
-                      active
-                        ? "bg-white text-[#6D1D7C] shadow-xs"
-                        : "text-white/90 hover:bg-white/15 hover:text-white"
-                    }`}
-                  >
-                    {item}
-                  </button>
-                );
-              })}
+              {/* Single-line Filter Bar on all screen sizes */}
+              <div
+                role="tablist"
+                aria-label="Filter subjects by curriculum"
+                className="mt-6 inline-flex w-full max-w-md items-center gap-1 rounded-full bg-[#F6F1FC] p-1 sm:w-auto sm:max-w-none sm:gap-1.5 sm:p-1.5"
+              >
+                {FILTERS.map((item) => {
+                  const active = filter === item;
+                  return (
+                    <button
+                      key={item}
+                      type="button"
+                      role="tab"
+                      aria-selected={active}
+                      onClick={() => setFilter(item)}
+                      className={`flex-1 cursor-pointer whitespace-nowrap rounded-full px-2 py-2 text-center text-xs font-bold transition-colors sm:flex-none sm:px-5 sm:py-2.5 sm:text-sm ${
+                        active
+                          ? "bg-[#6D1D7C] text-white shadow-xs"
+                          : "text-[#4A3B59] hover:bg-white/70 hover:text-[#6D1D7C]"
+                      }`}
+                    >
+                      {item}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* Right: Minimal Curriculum Coverage Snapshot */}
+            <div className="grid grid-cols-3 gap-2.5 sm:gap-3 lg:col-span-5">
+              <button
+                type="button"
+                onClick={() => setFilter("Nigerian")}
+                className={`cursor-pointer rounded-2xl border p-3.5 text-left transition-all sm:p-4 ${
+                  filter === "Nigerian"
+                    ? "border-[#6D1D7C] bg-[#F6F1FC]"
+                    : "border-[#E9E2F2] bg-white hover:border-[#C9B6DF]"
+                }`}
+              >
+                <p className="font-display text-lg font-extrabold text-[#1D1128] sm:text-xl">
+                  NG
+                </p>
+                <p className="mt-1 text-[11px] leading-tight font-semibold text-[#6D1D7C] sm:text-xs">
+                  Primary, BECE, WAEC &amp; JAMB
+                </p>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setFilter("British")}
+                className={`cursor-pointer rounded-2xl border p-3.5 text-left transition-all sm:p-4 ${
+                  filter === "British"
+                    ? "border-[#6D1D7C] bg-[#F6F1FC]"
+                    : "border-[#E9E2F2] bg-white hover:border-[#C9B6DF]"
+                }`}
+              >
+                <p className="font-display text-lg font-extrabold text-[#1D1128] sm:text-xl">
+                  UK
+                </p>
+                <p className="mt-1 text-[11px] leading-tight font-semibold text-[#EA580C] sm:text-xs">
+                  Primary, 11+, IGCSE &amp; A-Level
+                </p>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setFilter("Coding")}
+                className={`cursor-pointer rounded-2xl border p-3.5 text-left transition-all sm:p-4 ${
+                  filter === "Coding"
+                    ? "border-[#6D1D7C] bg-[#F6F1FC]"
+                    : "border-[#E9E2F2] bg-white hover:border-[#C9B6DF]"
+                }`}
+              >
+                <p className="font-display text-lg font-extrabold text-[#1D1128] sm:text-xl">
+                  &lt;/&gt;
+                </p>
+                <p className="mt-1 text-[11px] leading-tight font-semibold text-[#2563EB] sm:text-xs">
+                  Scratch, Python &amp; Web Dev
+                </p>
+              </button>
             </div>
           </div>
         </Reveal>
